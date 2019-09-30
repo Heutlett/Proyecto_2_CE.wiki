@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/Heutlett/Proyecto_2_CE/master/Diagrama%20de%20clases.png?token=AKSFMYM6JD4BME2PHDQ2ECC5TLRCA)
