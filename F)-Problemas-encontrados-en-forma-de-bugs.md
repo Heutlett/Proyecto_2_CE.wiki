@@ -1,1 +1,1 @@
-X
+_Los bugs se encuentran en el apartado de Issues con la etiqueta de "bugs"_
